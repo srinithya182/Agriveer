@@ -1,0 +1,41 @@
+# Node.js
+node_modules/
+dist/
+build/
+.next/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Arduino and embedded build artifacts
+*.bin
+*.elf
+*.hex
+*.map
+.pio/
+arduino_build/
+
+# Local hardware credentials
+secrets.h
+arduino_secrets.h
+
+# Cloud credentials
+serviceAccountKey.json
+firebase-adminsdk*.json
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
