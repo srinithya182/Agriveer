@@ -1,8 +1,8 @@
 //SERVER
 #include <WiFi.h>
 
-const char* ssid = "nithya";     
-const char* password = "123456789";  
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";  
 
 WiFiServer server(80);
 
@@ -54,10 +54,10 @@ void loop() {
 //CLIENT
 #include <WiFi.h>
 
-const char* ssid = "sharath";     
-const char* password = "12345678";  
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";  
 
-const char* serverIP = "192.168.94.142"; 
+const char* serverIP = "YOUR_SERVER_IP"; 
 const int serverPort = 80;
 
 const int sensorPin = 34;  
